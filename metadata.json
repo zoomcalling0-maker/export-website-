@@ -1,0 +1,6 @@
+{
+  "name": "Vertex Sportswear",
+  "description": "A sleek, minimalistic, modern wholesale manufacturing catalog for high-performance sportswear and custom activewear with bulk quotas and customizable specifications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
